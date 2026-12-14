@@ -8,6 +8,7 @@ authors = [
 ]
 requires-python = ">=3.13"
 dependencies = [
+    "gradio>=6.33.0",
     "ipykernel>=7.4.0",
     "matplotlib>=3.11.2",
     "opencv-python>=5.1.0.95",
