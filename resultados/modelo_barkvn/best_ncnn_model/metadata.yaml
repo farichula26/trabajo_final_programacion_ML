@@ -1,0 +1,69 @@
+description: Ultralytics YOLO26n-cls model trained on /content/trabajo_final_programacion_ML-1
+author: Ultralytics
+date: "2026-12-14T21:30:23.314381+00:00"
+version: "8.4.239"
+license: AGPL-3.0 License (https://ultralytics.com/license)
+docs: https://docs.ultralytics.com
+stride: 1
+task: classify
+head: Classify
+batch: 1
+imgsz:
+- 224
+- 224
+names:
+  0: acacia
+  1: adenanthera microsperma
+  2: adenium species
+  3: anacardium occidentale
+  4: annona squamosa
+  5: artocarpus altilis
+  6: artocarpus heterophyllus
+  7: barringtonia acutangula
+  8: cananga odorata
+  9: carica papaya
+  10: casuarina equisetifolia
+  11: cedrus
+  12: chrysophyllum cainino
+  13: citrus aurantiifolia
+  14: citrus grandis
+  15: cocos nucifera
+  16: dalbergia oliveri
+  17: delonix regia
+  18: dipterocarpus alatus
+  19: erythrina fusca
+  20: eucalyptus
+  21: ficus microcarpa
+  22: ficus racemosa
+  23: gmelina arborea roxb
+  24: hevea brasiliensis
+  25: hopea
+  26: khaya senegalensis
+  27: khaya senegalensis a-juss
+  28: lagerstroemia speciosa
+  29: magnolia alba
+  30: mangifera
+  31: melaleuca
+  32: melia azedarach
+  33: musa
+  34: nephelium lappaceum
+  35: persea
+  36: polyalthia longifolia
+  37: prunnus
+  38: prunus salicina
+  39: psidium guajava
+  40: pterocarpus macrocarpus
+  41: senna siamea
+  42: spondias mombin l
+  43: syzygium nervosum
+  44: tamarindus indica
+  45: tectona grandis
+  46: terminalia catappa
+  47: veitchia merrilli
+  48: wrightia
+  49: wrightia religiosa
+args:
+  quantize: null
+  embed: null
+channels: 3
+end2end: false
