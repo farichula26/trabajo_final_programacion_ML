@@ -1,0 +1,26 @@
+[project]
+name = "trabajo-final-programacion-ml"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "farid", email = "farid.j82@gmail.com" }
+]
+requires-python = ">=3.13"
+dependencies = [
+    "ipykernel>=7.4.0",
+    "matplotlib>=3.11.2",
+    "opencv-python>=5.1.0.95",
+    "scikit-image>=0.26.0",
+    "scikit-learn>=1.10.0",
+]
+
+[project.scripts]
+trabajo-final-programacion-ml = "trabajo_final_programacion_ml:main"
+
+[build-system]
+requires = ["uv_build>=0.13.7,<0.14.0"]
+build-backend = "uv_build"
+
+[tool.uv]
+package = false
